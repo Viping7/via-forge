@@ -6,10 +6,10 @@ export const About = () => {
     return (
         <section id="about" className="section-container border-t border-white/5">
             <div className="max-w-3xl">
-                <h2 className="text-3xl font-bold mb-8">Small Studio, Big Impact</h2>
+                <h2 className="text-3xl font-bold mb-8">Small Forge, Big Impact</h2>
                 <div className="space-y-6 text-lg text-muted leading-relaxed">
                     <p>
-                        We are a small, engineer-led studio focused on building reliable tools and systems. We don't have project managers—you talk directly to the engineers building your product.
+                        We are a small, engineer-led forge focused on building reliable tools and systems. We don't have project managers—you talk directly to the engineers building your product.
                     </p>
                     <p>
                         With over 10 years of experience in production environments, we emphasize simplicity and maintainability. We believe that the best code is the code that's easy to delete or replace.

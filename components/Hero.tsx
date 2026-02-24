@@ -18,7 +18,7 @@ export const Hero = () => {
                 transition={{ duration: 0.6 }}
                 className="inline-block px-3 py-1 mb-6 text-xs font-mono tracking-widest uppercase border border-white/10 rounded-full glass text-muted"
             >
-                Engineering Studio
+                Engineering Forge
             </motion.div>
             <motion.h1
                 initial={{ opacity: 0, y: 20 }}
@@ -42,12 +42,10 @@ export const Hero = () => {
                 transition={{ duration: 0.6, delay: 0.3 }}
                 className="flex flex-col sm:flex-row gap-4"
             >
-                <button className="px-8 py-4 bg-white text-black font-semibold rounded-lg hover:shadow-[0_0_20px_rgba(193,60,98,0.4)] transition-all hover:scale-105 active:scale-95">
+                <a href="https://calendly.com/vipin-vipin-g498/30min"
+                    target="_blank" className="px-8 py-4 bg-white text-black font-semibold rounded-lg hover:shadow-[0_0_20px_rgba(193,60,98,0.4)] transition-all hover:scale-105 active:scale-95">
                     Book a consultation
-                </button>
-                <button className="px-8 py-4 glass text-white font-semibold rounded-lg hover:bg-white/10 transition-all border border-white/10 active:scale-95">
-                    Work with us
-                </button>
+                </a>
             </motion.div>
         </section>
     );

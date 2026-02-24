@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Network, Scaling, Database, ShieldCheck, Repeat, Code } from 'lucide-react';
+import { Network, Scaling, Database, ShieldCheck, Repeat, Code, ArrowRight } from 'lucide-react';
 
 export const DesignSection = () => {
     return (
@@ -11,9 +11,12 @@ export const DesignSection = () => {
                     <p className="text-muted leading-relaxed mb-8">
                         Good architecture is invisible when done right. We build systems that stay clean as they scale.
                     </p>
-                    <div className="p-6 rounded-2xl glass border border-white/10 italic text-muted text-sm">
+                    <div className="p-6 rounded-2xl glass border border-white/10 italic text-muted text-sm mb-6">
                         "We fix the bottlenecks before they become outages."
                     </div>
+                    <a href="/system-design" className="inline-flex items-center gap-2 text-accent font-medium hover:gap-3 transition-all text-sm">
+                        View Detailed Architecture <ArrowRight className="w-4 h-4" />
+                    </a>
                 </div>
 
                 <div className="lg:w-2/3 grid grid-cols-1 sm:grid-cols-2 gap-6">

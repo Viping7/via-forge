@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Sparkles, Cpu, Terminal, LineChart } from 'lucide-react';
+import { Sparkles, Cpu, Terminal, LineChart, ArrowRight } from 'lucide-react';
 
 export const AISection = () => {
     return (
@@ -41,9 +41,12 @@ export const AISection = () => {
                     <h3 className="text-xl font-semibold mb-2">Our Approach</h3>
                     <p className="text-muted">Use-case driven, privacy-aware, and production-ready by default.</p>
                 </div>
-                <div className="flex gap-4">
+                <div className="flex flex-col sm:flex-row gap-4">
                     <div className="px-4 py-2 rounded bg-white/5 border border-white/10 text-xs font-mono">Privacy-First</div>
                     <div className="px-4 py-2 rounded bg-white/5 border border-white/10 text-xs font-mono">LLM-Agnostic</div>
+                    <a href="/ai-consulting" className="sm:ml-4 inline-flex items-center gap-2 text-accent font-medium hover:gap-3 transition-all text-sm">
+                        Detailed Service <ArrowRight className="w-4 h-4" />
+                    </a>
                 </div>
             </div>
         </section>

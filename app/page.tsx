@@ -21,13 +21,27 @@ export default function Home() {
       <Navbar />
       <main className="relative z-10">
         <Hero />
-        <Services />
-        <FeaturedTool />
-        <AISection />
-        <DevSection />
-        <DesignSection />
-        <About />
-        <Contact />
+        <div className="section-gradient-purple">
+          <Services />
+        </div>
+        <div className="section-gradient-pink">
+          <FeaturedTool />
+        </div>
+        <div className="section-gradient-red">
+          <AISection />
+        </div>
+        <div className="section-gradient-purple">
+          <DevSection />
+        </div>
+        <div className="section-gradient-pink">
+          <DesignSection />
+        </div>
+        <div className="section-gradient-red">
+          <About />
+        </div>
+        <div className="section-gradient-purple border-t border-white/5">
+          <Contact />
+        </div>
       </main>
       <Footer />
     </div>
